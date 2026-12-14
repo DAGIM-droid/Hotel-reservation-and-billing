@@ -8,7 +8,6 @@
 - 4: [Hailu Assefa.       RCD/0599/2017]
 - 5: [Sudies Bahiru.      RCD/0634/2017]
 
-
 2. Project Description
 
 The Hotel Reservation and Billing System is a web-based project developed for the Internet Programming I course at St. Mary's University.
@@ -28,7 +27,7 @@ The system helps hotel staff manage rooms, guest reservations, payments, and bil
 
 4. Project Features
 
-- User registration and login
+- User egistration and login
 - Dashboard
 - Room management
 - Room type management
@@ -41,26 +40,26 @@ The system helps hotel staff manage rooms, guest reservations, payments, and bil
 
 5. Project Pages
 
--Login Page
--Guest Registration Page
--Dashboard
--Rooms Page
--Room Details and Management Page
--Room Types Page
--Reservations Page
--Guest Management Page
--Payments Page
--Profile and Password Page
+- Login Page
+- Guest Registration Page
+- Dashboard
+- Rooms Page
+- Room Details and Management Page
+- Room Types Page
+- Reservations Page
+- Guest Management Page
+- Payments Page
+- Profile and Password Page
 
 
-7. Installation and Running
+6. Installation and Running
 
--Install Node.js and XAMPP.
--Start MySQL using XAMPP.
--Import the provided database SQL file into phpMyAdmin.
--Install backend dependencies using "npm install".
--Follow the backend README instructions to configure and start the API.
--Open the frontend using a local development server.
+- Install Node.js and XAMPP.
+- Start MySQL using XAMPP.
+- Import the provided database SQL file into phpMyAdmin.
+- Install backend dependencies using "npm install".
+- Follow the backend README instructions to configure and start the API.
+- Open the frontend using a local development server.
 
 7. Team planned Extensions
 
@@ -69,8 +68,8 @@ The system helps hotel staff manage rooms, guest reservations, payments, and bil
 
 8. Project Status
 
--Currently under development.
+- Currently under development.
 
 9. AI Usage Declaration
 
--We may use AI tools for learning, debugging, and guidance. All final implementation and project decisions are reviewed and completed by the group members.
+- We may use AI tools for learning, debugging, and guidance. All final implementation and project decisions are reviewed and completed by the group members.
