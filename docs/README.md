@@ -1,4 +1,4 @@
 # Project Documentation
 
-This folder contains the planning documents and guidelines
+This folder contains the wireframe pages and guidelines
 for the Hotel Reservation and Billing System.
